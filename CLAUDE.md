@@ -4,6 +4,8 @@ hide: true
 
 # CLAUDE.md
 
+代理改这个仓库时，以 [AGENTS.md](AGENTS.md) 为准。GitHub Pages 从 `master` 发布。
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Technology Stack
@@ -52,6 +54,6 @@ cd assets && gulp post -n "Post Title"
 - Color themes: auto, dark, or light (configured in _config.yml)
 
 ### Deployment
-- GitHub Pages auto-deploys from `main` branch
+- GitHub Pages auto-deploys from the `master` branch
 - Uses remote theme: `sylhare/Type-on-Strap`
 - No custom build process required for deployment

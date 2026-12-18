@@ -29,4 +29,4 @@ gulp webp
 
 ## Deployment
 
-The site is automatically deployed to GitHub Pages whenever changes are pushed to the `main` branch.
+The site is automatically deployed to GitHub Pages whenever changes are pushed to the `master` branch.
